@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment and Local Configuration Files
+.env
+.env.local
+.env.*
+!.env.example
+**/config/db.local.php
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Logs and Databases
+*.log
+*.sql.gz
+*.sqlite
+*.db
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and Editor Folders / Temp Files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+
+# User Uploaded Runtime Files
+**/assets/uploads/*
+!**/assets/uploads/.gitkeep
